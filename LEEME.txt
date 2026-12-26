@@ -1,0 +1,18 @@
+PHUKET SOG · SOFT UI PREVIEW · TURNOS
+
+Abre «Abrir Phuket Soft UI.cmd» con doble clic. En Personal, elige «Entrar en modo prueba» y después «Crear horario de Cocina» o «Crear horario de Salón».
+
+Acceso a Personal
+http://127.0.0.1:8779/#personal
+
+Tableros directos con el servidor de esta copia iniciado
+http://127.0.0.1:8779/turnos/cocina
+http://127.0.0.1:8779/turnos/salon
+
+El proceso usa el Python instalado en el equipo y solo escucha en 127.0.0.1. Después de reiniciar el equipo vuelve a usar el lanzador. El puerto 8779 es exclusivo de esta copia.
+
+Cada + crea una asignación. Abre una tarjeta para editar o eliminar. Arrastra la tarjeta para cambiar día y turno. En móvil arrastra desde los seis puntos o toca la tarjeta y cambia los campos.
+
+Los horarios se guardan en el navegador de este equipo. Usa el mismo perfil y la misma dirección. Al borrar datos del sitio o cerrar una ventana privada puedes perderlos. El HTML abierto directamente tiene un almacén independiente.
+
+Esta copia está destinada a pruebas. No contiene el respaldo de la vista previa anterior ni se conecta al sistema del restaurante. La carta procede de la instantánea incluida en la vista previa. El respaldo de pruebas de costeo es exclusivo de esta carpeta. Los horarios no se incorporan a ese respaldo.
